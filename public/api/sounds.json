@@ -41,6 +41,11 @@
       "mp3": "/sounds/All-the-Crap.mp3"
     },
     {
+      "name": "America Loves",
+      "artist": "Tom Hopkins",
+      "mp3": "/sounds/America-Loves.mp3"
+    },
+    {
       "name": "Another Dick",
       "artist": "Teri Griffin",
       "mp3": "/sounds/Another-Dick.mp3"
@@ -159,6 +164,11 @@
       "name": "Can't beat that gator meat",
       "artist": "Jennifer Rehm",
       "mp3": "/sounds/Can't-beat-that-Gator-meat.mp3"
+    },
+    {
+      "name": "Children",
+      "artist": "Scott Ferrall",
+      "mp3": "/sounds/Children.mp3"
     },
     {
       "name": "Chuck it or cock it",
